@@ -15,6 +15,9 @@ const App = () => {
         <Route path='/create' element={<CreatePage />} />
         <Route path='/note/:id' element={<NoteDetailPage />} />
       </Routes>
+      <footer>
+        Created by Reinier Mariscotes
+      </footer>
     </div>
     
   )
